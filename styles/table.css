@@ -1,0 +1,20 @@
+table, td, th {
+    border-width: 5px;
+    border-style: solid;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    font-size: 24px;
+}
+
+td {
+    font-size: 20px;
+    background-color: var(--color-bg);
+}
+
+.table-name {
+    font-weight: 600;
+    background-color: var(--color-primary_soft);
+}
