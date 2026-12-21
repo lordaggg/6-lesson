@@ -10,7 +10,7 @@
     width: auto;
     height: 5px;
     background-color: var(--color-primary_soft);
-    border-radius: 8px;
+    border-radius: var(--radius-main);
 }
 
 .description-text {
