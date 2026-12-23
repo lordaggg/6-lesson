@@ -11,7 +11,7 @@
     background-color: var(--color-primary);
     width: 350px;
     height: 580px;
-    border-radius: var(--radius-primary);
+    border-radius: var(--radius-main);
     padding: var(--padding-primary);
     transition: transform 0.5s ease;
 }
@@ -23,49 +23,11 @@
 .card-image {
     width: 330px;
     height: 270px;
-    border-radius: var(--radius-primary);
+    border-radius: var(--radius-main);
     border: 2px solid var(--color-primary_soft);
 }
 
-@media (max-width: 1024px) {
-
-    .card-item {
-        width: 314px;
-        height: 540px;
-    }
-
-    .card-image {
-        width: 294px;
-        height: 200px;
-    }
+.price-text {
+    font-size: 24px;
+    font-weight: bold;
 }
-
-@media (max-width: 768px) {
-
-    .card-item {
-        width: 229px;
-        height: 540px;
-    }
-
-    .card-image {
-        width: 209px;
-        height: 170px;
-    }
-}
-
-@media (max-width: 500px) {
-
-    .card-item {
-        width: 220px;
-        height: 520px;
-    }
-
-    .card-image {
-        width: 200px;
-        height: 180px;
-    }
-
-}
-
-
-

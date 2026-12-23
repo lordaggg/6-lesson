@@ -3,7 +3,7 @@
 }
 
 .about-image {
-    border-radius: var(--radius-primary);
+    border-radius: var(--radius-main);
     width: 125px;
     height: auto;
 }

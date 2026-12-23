@@ -10,53 +10,13 @@
     width: auto;
     height: 5px;
     background-color: var(--color-primary_soft);
-    border-radius: var(--radius-primary);
+    border-radius: var(--radius-main);
 }
 
 .description-text {
     font-size: 16px;
-    text-align: justify;
 }
 
 .text-center {
     text-align: center;
-}
-
-.price-text {
-    font-size: 24px;
-    font-weight: bold;
-}
-
-
-@media (max-width: 1024px) {
-    
-}
-
-@media (max-width: 768px) {
-    .title-text_adaptive {
-        font-size: 19px;
-    }
-
-    .description-text_adaptive {
-        font-size: 15px;
-    }
-
-    .price-text {
-        font-size: 19px;
-    }
-}
-
-@media (max-width: 500px) {
-
-    .title-text_adaptive {
-        font-size: 17px;
-    }
-
-    .description-text_adaptive {
-        font-size: 14px;
-    }
-
-    .price-text {
-        font-size: 17px;
-    }
 }
